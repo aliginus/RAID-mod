@@ -1,0 +1,16 @@
+<mod name="RACWR™ - Realistic Ammo Capacity Weapon Rebalance"
+		author="[MJ-12] Majestic-12"
+		description="Rebalances the magazine capacities of weapons to be more realistic"
+		version="2.11"
+		cannot_be_disabled="false"
+		early_init="false">
+   
+	<hooks>
+		<post hook_id="lib/tweak_data/upgradestweakdata" script_path="upgradestweakdata.lua" />
+		<post hook_id="lib/tweak_data/interactiontweakdata"  script_path="interactiontweakdata.lua" />
+		<post hook_id="lib/tweak_data/vehicletweakdata"         script_path="vehicletweakdata.lua" />
+		<post hook_id="lib/tweak_data/weapontweakdata" script_path="weapontweakdata.lua"/>
+		<post hook_id="lib/tweak_data/weaponskillstweakdata" script_path="weaponskillstweakdata.lua"/>
+		
+	</hooks>
+</mod>
